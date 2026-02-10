@@ -1,4 +1,6 @@
-package works;
+package main;
+
+import views.MyPanel;
 
 public class Main {
 
